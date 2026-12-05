@@ -1611,3 +1611,232 @@ footer#contact .social-icons a:focus-visible {
         transform: translateY(0);
     }
 }
+
+
+/* =========================================
+   Y4PEL DONATION SECTION
+========================================= */
+
+.y4pel-donate-section {
+  position: relative;
+  padding: 90px 24px;
+  background: #f5f8f6;
+  color: #173c30;
+  scroll-margin-top: 90px;
+}
+
+.y4pel-donate-container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.y4pel-donate-heading {
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.y4pel-donate-eyebrow {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #b18a3b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.y4pel-donate-heading h2 {
+  margin: 0 0 18px;
+  color: #173c30;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.2;
+  font-weight: 750;
+}
+
+.y4pel-donate-heading p {
+  margin: 0;
+  color: #65746c;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.y4pel-donate-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.y4pel-donate-message {
+  padding: 20px 0;
+}
+
+.y4pel-donate-message h3 {
+  margin: 0 0 22px;
+  color: #173c30;
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.y4pel-donate-message p {
+  margin: 0 0 18px;
+  color: #65746c;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.y4pel-donate-message .y4pel-donate-thanks {
+  margin-top: 25px;
+  color: #a17a30;
+  font-weight: 700;
+}
+
+.y4pel-donate-card {
+  padding: 42px 35px;
+  background: #ffffff;
+  border: 1px solid #e5ece7;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(23, 60, 48, 0.08);
+  text-align: center;
+}
+
+.y4pel-donate-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  background: #edf4ef;
+  color: #b18a3b;
+  font-size: 27px;
+}
+
+.y4pel-donate-card-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #b18a3b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.y4pel-donate-card h3 {
+  margin: 0 0 15px;
+  color: #173c30;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.y4pel-donate-card > p {
+  margin: 0 auto 25px;
+  max-width: 400px;
+  color: #718078;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.y4pel-paypal-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 17px 22px;
+  border-radius: 8px;
+  background: #173c30;
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 750;
+  text-decoration: none !important;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.y4pel-paypal-button:hover {
+  background: #245744;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+.y4pel-paypal-button span:last-child {
+  font-size: 20px;
+}
+
+.y4pel-donate-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 17px;
+  color: #87928b;
+  font-size: 12px;
+}
+
+.y4pel-donate-divider {
+  height: 1px;
+  margin: 28px 0 22px;
+  background: #e9eeea;
+}
+
+.y4pel-donate-card .y4pel-donate-contact {
+  margin: 0;
+  color: #7b8981;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.y4pel-donate-contact a {
+  color: #a17a30;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.y4pel-donate-contact a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+
+@media (max-width: 800px) {
+  .y4pel-donate-section {
+    padding: 65px 20px;
+  }
+
+  .y4pel-donate-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .y4pel-donate-message {
+    padding: 0;
+  }
+
+  .y4pel-donate-message h3 {
+    font-size: 27px;
+  }
+
+  .y4pel-donate-card {
+    padding: 32px 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .y4pel-donate-section {
+    padding: 55px 16px;
+  }
+
+  .y4pel-donate-heading {
+    margin-bottom: 35px;
+  }
+
+  .y4pel-donate-heading h2 {
+    font-size: 29px;
+  }
+
+  .y4pel-donate-card h3 {
+    font-size: 22px;
+  }
+}

@@ -4,13 +4,13 @@
  * The initial entries are editable starter data, not verified organisation records.
  */
 const REPRESENTED_COUNTRIES = [
-  { name: "Algeria", description: "Part of the African network.", iso: "DZA" },
+  { name: "Algeria", description: "Part of the African network.", iso: "DZ" },
   { name: "Egypt", description: "Part of the African network.", iso: "EGY" },
   { name: "Senegal", description: "Part of the African network.", iso: "SEN" },
   { name: "Nigeria", description: "Part of the African network.", iso: "NGA" },
   { name: "Burkina Faso", description: "Part of the African network.", iso: "BFA" },
   { name: "Cameroon", description: "Part of the African network.", iso: "CMR" },
-  { name: "Democratic Republic of the Congo", description: "Part of the African network.", iso: "COD" },
+  { name: "Dem.Rep.Congo", description: "Part of the African network.", iso: "COD" },
   { name: "Ethiopia", description: "Part of the African network.", iso: "ETH" },
   { name: "Kenya", description: "Part of the African network.", iso: "KEN" },
   { name: "Somalia", description: "Part of the African network.", iso: "SOM" },
@@ -19,7 +19,7 @@ const REPRESENTED_COUNTRIES = [
   { name: "Zambia", description: "Part of the African network.", iso: "ZMB" },
   { name: "Namibia", description: "Part of the African network.", iso: "NAM" },
   { name: "Madagascar", description: "Part of the African network.", iso: "MDG" },
-  { name: "S. Sudan", description: "Part of the African network.", iso: "SS" },
+  { name: "S.Sudan", description: "Part of the African network.", iso: "SS" },
   { name: "Ghana", description: "Part of the African network.", iso: "GH" }
 ];
 const representedByName = new Map(REPRESENTED_COUNTRIES.map(country => [country.name, country]));

@@ -20,7 +20,7 @@ const REPRESENTED_COUNTRIES = [
   { name: "Namibia", description: "Part of the African network.", iso: "NAM" },
   { name: "Madagascar", description: "Part of the African network.", iso: "MDG" }
   { name: "South Sudan", description: "Part of the African network.", iso: "SS" }
-{ name: "Ghana", description: "Part of the African network.", iso: "GH" }
+  { name: "Ghana", description: "Part of the African network.", iso: "GH" }
 ];
 const representedByName = new Map(REPRESENTED_COUNTRIES.map(country => [country.name, country]));
 const countryCount = document.getElementById("countryCount");

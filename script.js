@@ -19,7 +19,7 @@ const REPRESENTED_COUNTRIES = [
   { name: "Zambia", description: "Part of the African network.", iso: "ZMB" },
   { name: "Namibia", description: "Part of the African network.", iso: "NAM" },
   { name: "Madagascar", description: "Part of the African network.", iso: "MDG" },
-  { name: "South Sudan", description: "Part of the African network.", iso: "SS" },
+  { name: "S. Sudan", description: "Part of the African network.", iso: "SS" },
   { name: "Ghana", description: "Part of the African network.", iso: "GH" }
 ];
 const representedByName = new Map(REPRESENTED_COUNTRIES.map(country => [country.name, country]));
